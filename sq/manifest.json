@@ -683,6 +683,252 @@
       "status": "gepostet",
       "ig_post_id": "18100426418484969",
       "ig_posted_at": "2026-11-29T19:27:21+01:00"
+    },
+    {
+      "id": "2026-11-30-feed",
+      "date": "2026-11-30",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-11-30/reel.mp4"
+      ],
+      "caption": "Ein Grippemittel aus einem Weihnachtsgewürz? 🌟\n\nWahr oder erfunden? Wahr. Der Grundstoff für das Grippemittel Tamiflu, die Shikimisäure, wurde lange aus Sternanis gewonnen. Heute stellen Hersteller ihn auch mit Hilfe von Bakterien her.\n\nWichtig: Sternanistee hilft nicht gegen Grippe. Erst mehrere Schritte im Chemielabor machen aus dem Pflanzenstoff ein Medikament.\n\nIn Pflanzen steckt oft mehr, als man ihnen ansieht. Genau darum geht es in meinem Thriller Stille Quelle: ein Virus aus dem Amazonas und eine unscheinbare Pflanze, an der jeder vorbeiläuft. Geschrieben von einem Biologen.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#wahroderfalsch #sternanis #heilpflanzen #stillequelle #biologie",
+      "fb_caption": "Ein Grippemittel aus einem Weihnachtsgewürz? 🌟\n\nWahr oder erfunden? Wahr. Der Grundstoff für das Grippemittel Tamiflu, die Shikimisäure, wurde lange aus Sternanis gewonnen. Heute stellen Hersteller ihn auch mit Hilfe von Bakterien her.\n\nWichtig: Sternanistee hilft nicht gegen Grippe. Erst mehrere Schritte im Chemielabor machen aus dem Pflanzenstoff ein Medikament.\n\nIn Pflanzen steckt oft mehr, als man ihnen ansieht. Genau darum geht es in meinem Thriller Stille Quelle: ein Virus aus dem Amazonas und eine unscheinbare Pflanze, an der jeder vorbeiläuft. Geschrieben von einem Biologen.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #sternanis #heilpflanzen #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Ein Grippemittel aus einem Weihnachtsgewürz. Wahr oder erfunden? Was meinst du? Wahr. Der Grundstoff für Tamiflu wurde lange aus Sternanis gewonnen. Sternanistee hilft trotzdem nicht gegen Grippe. Unterschätz nie, was in einer Pflanze steckt. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "wahr",
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-11-30-story",
+      "date": "2026-11-30",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-11-30/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-01-feed",
+      "date": "2026-12-01",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-01/reel.mp4"
+      ],
+      "caption": "Ein Baum. 43 Ameisenarten. 🐜\n\nDer Biologe Edward O. Wilson hat 1987 in Peru auf einem einzigen Regenwaldbaum 43 Ameisenarten gezählt. Ungefähr so viele wie auf den gesamten Britischen Inseln.\n\nDer Amazonas steckt voller Leben, das wir kaum kennen. Pflanzen, Tiere, Pilze. Und Viren. Dort beginnt mein Thriller Stille Quelle: Ein Forscherteam bringt etwas mit, das niemand kennt. Echte Biologie, verpackt in Spannung.\n\nHättest du das gedacht? Schreib 🐜 in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#amazonas #regenwald #biologie #stillequelle #wissenschaftsthriller",
+      "fb_caption": "Ein Baum. 43 Ameisenarten. 🐜\n\nDer Biologe Edward O. Wilson hat 1987 in Peru auf einem einzigen Regenwaldbaum 43 Ameisenarten gezählt. Ungefähr so viele wie auf den gesamten Britischen Inseln.\n\nDer Amazonas steckt voller Leben, das wir kaum kennen. Pflanzen, Tiere, Pilze. Und Viren. Dort beginnt mein Thriller Stille Quelle: Ein Forscherteam bringt etwas mit, das niemand kennt. Echte Biologie, verpackt in Spannung.\n\nHättest du das gedacht? Schreib 🐜 in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#amazonas #regenwald #biologie #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Ein einziger Baum im Amazonas. Dreiundvierzig Ameisenarten. So viele wie auf den gesamten Britischen Inseln. Gezählt hat sie der Biologe Edward Wilson in Peru. Was lebt da draußen noch, das niemand kennt? Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "regenwald_voegel.mp3",
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-01-story",
+      "date": "2026-12-01",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-01/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-02-feed",
+      "date": "2026-12-02",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-02/slide_01.jpg",
+        "sq/posts/2026-12-02/slide_02.jpg",
+        "sq/posts/2026-12-02/slide_03.jpg",
+        "sq/posts/2026-12-02/slide_04.jpg",
+        "sq/posts/2026-12-02/slide_05.jpg",
+        "sq/posts/2026-12-02/slide_06.jpg"
+      ],
+      "caption": "Das ist Marc. Sofias Verlobter. 💍\n\nEr hat einen Plan. Für die Hochzeit, für die Zukunft, für Sofia. Ein ruhiges Leben in Heidelberg. Perfekt, oder?\n\nDie Frage ist nur: Will sie das auch? Wisch durch und lern ihn kennen. Ohne Spoiler.\n\nBist du Team Marc oder Team Tom? Schreib es in die Kommentare.\n\nWas passiert, wenn Sofias geplantes Leben auf den Amazonas trifft, liest du in meinem Thriller Stille Quelle. Hol ihn dir als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#stillequelle #buchcharaktere #thriller #bookstagram #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-02/fb.jpg",
+      "fb_caption": "Das ist Marc. Sofias Verlobter. 💍\n\nEr hat einen Plan. Für die Hochzeit, für die Zukunft, für Sofia. Ein ruhiges Leben in Heidelberg. Perfekt, oder?\n\nDie Frage ist nur: Will sie das auch? Ohne Spoiler.\n\nBist du Team Marc oder Team Tom? Schreib es in die Kommentare.\n\nWas passiert, wenn Sofias geplantes Leben auf den Amazonas trifft, liest du in meinem Thriller Stille Quelle. Hol ihn dir als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#stillequelle #buchcharaktere #thriller #bookstagram #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-02-story",
+      "date": "2026-12-02",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-02/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-03-feed",
+      "date": "2026-12-03",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-03/reel.mp4"
+      ],
+      "caption": "Steht bei dir auch ein Kaktus neben dem Bildschirm? 🌵\n\nWahr oder erfunden: Er schluckt die Strahlung. Erfunden. Pflanzen ziehen keine Strahlung an. Ein Kaktus fängt höchstens den kleinen Teil ab, der ihn direkt trifft, wie jeder andere Gegenstand auch. Moderne Bildschirme erzeugen ohnehin nur sehr schwache Felder.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine Pflanze, die mehr kann, als alle denken.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#wahroderfalsch #kaktus #mythos #stillequelle #biologie",
+      "fb_caption": "Steht bei dir auch ein Kaktus neben dem Bildschirm? 🌵\n\nWahr oder erfunden: Er schluckt die Strahlung. Erfunden. Pflanzen ziehen keine Strahlung an. Ein Kaktus fängt höchstens den kleinen Teil ab, der ihn direkt trifft, wie jeder andere Gegenstand auch. Moderne Bildschirme erzeugen ohnehin nur sehr schwache Felder.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine Pflanze, die mehr kann, als alle denken.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #kaktus #mythos #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Ein Kaktus neben dem Bildschirm schluckt die Strahlung. Wahr oder erfunden? Was meinst du? Erfunden. Pflanzen ziehen keine Strahlung an. Ein Kaktus fängt höchstens ab, was ihn direkt trifft. Was alle glauben, muss nicht stimmen. Genau darum geht es in diesem Thriller. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "erfunden",
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-03-story",
+      "date": "2026-12-03",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-03/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-04-feed",
+      "date": "2026-12-04",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-04/reel.mp4"
+      ],
+      "caption": "Warum werden Fledermäuse von ihren Viren nicht krank? 🦇\n\nFledermäuse tragen viele Viren in sich, auch solche, die für Menschen gefährlich sind. Sie selbst bleiben meist gesund. Studien zeigen: Ihr Immunsystem bremst Entzündungsreaktionen, die bei uns schwere Schäden anrichten. Forscher vermuten eine Anpassung an das Fliegen, das ihren Körper enorm fordert.\n\nÜbrigens: Fledermäuse sind wichtig für die Natur und in Deutschland streng geschützt. Gefährlich wird es vor allem, wenn wir ihnen zu nahe kommen.\n\nWie ein Virus aus dem Regenwald zur Bedrohung wird, erzählt mein Thriller Stille Quelle. Spannung mit echter Wissenschaft, geschrieben von einem Biologen.\n\nHättest du es gewusst? Schreib 🦇 in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#fledermaus #viren #virologie #stillequelle #wissenschaft",
+      "fb_caption": "Warum werden Fledermäuse von ihren Viren nicht krank? 🦇\n\nFledermäuse tragen viele Viren in sich, auch solche, die für Menschen gefährlich sind. Sie selbst bleiben meist gesund. Studien zeigen: Ihr Immunsystem bremst Entzündungsreaktionen, die bei uns schwere Schäden anrichten. Forscher vermuten eine Anpassung an das Fliegen, das ihren Körper enorm fordert.\n\nÜbrigens: Fledermäuse sind wichtig für die Natur und in Deutschland streng geschützt. Gefährlich wird es vor allem, wenn wir ihnen zu nahe kommen.\n\nWie ein Virus aus dem Regenwald zur Bedrohung wird, erzählt mein Thriller Stille Quelle. Spannung mit echter Wissenschaft, geschrieben von einem Biologen.\n\nHättest du es gewusst? Schreib 🦇 in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#fledermaus #viren #virologie #stillequelle #wissenschaft",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Fledermäuse tragen gefährliche Viren in sich. Und werden davon nicht krank. Ihr Immunsystem bremst Entzündungen, die uns schwer zusetzen würden. Forscher vermuten: eine Anpassung ans Fliegen. Gefährlich wird es erst, wenn ein Virus überspringt. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "fledermaus_fluegel.mp3",
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-04-story",
+      "date": "2026-12-04",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-04/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-05-feed",
+      "date": "2026-12-05",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-05/slide_01.jpg",
+        "sq/posts/2026-12-05/slide_02.jpg",
+        "sq/posts/2026-12-05/slide_03.jpg",
+        "sq/posts/2026-12-05/slide_04.jpg",
+        "sq/posts/2026-12-05/slide_05.jpg",
+        "sq/posts/2026-12-05/slide_06.jpg"
+      ],
+      "caption": "Was haben Kakao, Vanille und Zimt gemeinsam? 🎄\n\nSie kommen aus den Tropen. Kakao stammt aus dem oberen Amazonas, wo Menschen die Bohnen schon vor über 5.000 Jahren nutzten. Wisch durch: drei Zutaten, drei Geschichten.\n\nSpeicher dir den Post für den nächsten Kakao.\n\nDer Regenwald steckt voller Pflanzen, deren Kräfte wir noch nicht kennen. Genau dort beginnt mein Thriller Stille Quelle. Ein Geschenk für alle, die Spannung mit echter Wissenschaft mögen. Als Taschenbuch, Hardcover oder E-Book.\nLink in der Bio.\n\n#advent #kakao #regenwald #stillequelle #biologie",
+      "fb_image": "sq/posts/2026-12-05/fb.jpg",
+      "fb_caption": "Was haben Kakao, Vanille und Zimt gemeinsam? 🎄\n\nSie kommen aus den Tropen. Kakao stammt aus dem oberen Amazonas, wo Menschen die Bohnen schon vor über 5.000 Jahren nutzten.\n\nSpeicher dir den Post für den nächsten Kakao.\n\nDer Regenwald steckt voller Pflanzen, deren Kräfte wir noch nicht kennen. Genau dort beginnt mein Thriller Stille Quelle. Ein Geschenk für alle, die Spannung mit echter Wissenschaft mögen. Als Taschenbuch, Hardcover oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#advent #kakao #regenwald #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-05-story",
+      "date": "2026-12-05",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-05/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-06-feed",
+      "date": "2026-12-06",
+      "kind": "feed",
+      "type": "image",
+      "files": [
+        "sq/posts/2026-12-06/feed.jpg"
+      ],
+      "caption": "Nikolaus mal anders: Schokolade, Nüsse und ein Virus aus dem Amazonas. 🎅🌿\n\nStille Quelle ist mein Thriller über eine Botanikerin, eine unscheinbare Pflanze und eine Lüge, die jemand um jeden Preis verbergen will. Echte Wissenschaft, geschrieben von einem Biologen.\n\nPasst in jeden Stiefel und unter jeden Baum. Als Taschenbuch, Hardcover oder E-Book.\nKommentiere QUELLE, und ich schick dir den Link.\n\n#nikolaus #buchgeschenk #thriller #stillequelle #lesetipp",
+      "fb_caption": "Nikolaus mal anders: Schokolade, Nüsse und ein Virus aus dem Amazonas. 🎅🌿\n\nStille Quelle ist mein Thriller über eine Botanikerin, eine unscheinbare Pflanze und eine Lüge, die jemand um jeden Preis verbergen will. Echte Wissenschaft, geschrieben von einem Biologen.\n\nPasst in jeden Stiefel und unter jeden Baum. Als Taschenbuch, Hardcover oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#nikolaus #buchgeschenk #thriller #stillequelle #lesetipp",
+      "manychat": true,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-06-story",
+      "date": "2026-12-06",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-06/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
     }
   ]
 }
