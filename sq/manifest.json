@@ -967,6 +967,257 @@
       "status": "gepostet",
       "ig_post_id": "18619185580064252",
       "ig_posted_at": "2026-12-06T19:26:47+01:00"
+    },
+    {
+      "id": "2026-12-07-feed",
+      "date": "2026-12-07",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-07/reel.mp4"
+      ],
+      "caption": "Ein vergessener Laborteller. Ein bisschen Schimmel. Und Millionen gerettete Leben. 🧫\n\nWahr oder erfunden? Wahr. 1928 kam Alexander Fleming aus dem Urlaub zurück. Auf einer Schale mit Bakterien wuchs ein Schimmelpilz, und rund um ihn herum waren die Bakterien verschwunden. Daraus wurde Penicillin.\n\nManche der größten Entdeckungen sehen am Anfang aus wie nichts. Genau darum geht es in meinem Thriller Stille Quelle: ein Virus aus dem Amazonas, und die Rettung steckt in einer Pflanze, an der alle vorbeilaufen. Geschrieben von einem Biologen.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#wahroderfalsch #penicillin #wissenschaft #stillequelle #biologie",
+      "fb_caption": "Ein vergessener Laborteller. Ein bisschen Schimmel. Und Millionen gerettete Leben. 🧫\n\nWahr oder erfunden? Wahr. 1928 kam Alexander Fleming aus dem Urlaub zurück. Auf einer Schale mit Bakterien wuchs ein Schimmelpilz, und rund um ihn herum waren die Bakterien verschwunden. Daraus wurde Penicillin.\n\nManche der größten Entdeckungen sehen am Anfang aus wie nichts. Genau darum geht es in meinem Thriller Stille Quelle: ein Virus aus dem Amazonas, und die Rettung steckt in einer Pflanze, an der alle vorbeilaufen. Geschrieben von einem Biologen.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#wahroderfalsch #penicillin #wissenschaft #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Eine der wichtigsten Arzneien der Welt begann mit einer verschimmelten Laborschale. Wahr oder erfunden? Was meinst du? WAHR. Neunzehnhundertachtundzwanzig kam Alexander Fleming aus dem Urlaub zurück. Auf einer Bakterienschale wuchs Schimmel. Rund um den Schimmel: keine Bakterien. Daraus wurde Penicillin. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "wahr",
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-07-story",
+      "date": "2026-12-07",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-07/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-08-feed",
+      "date": "2026-12-08",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-08/reel.mp4"
+      ],
+      "caption": "Pflanzen können nicht weglaufen. Aber sie können Hilfe holen. 🌽\n\nFrisst eine Raupe an einer Maispflanze, verströmt die Pflanze einen besonderen Duft. Der lockt winzige Schlupfwespen an. Sie legen ihre Eier in die Raupe, und das Problem erledigt sich. Forscher haben das schon 1990 im Fachjournal Science beschrieben.\n\nIch bin Biologe. Genau solche echte Wissenschaft steckt in meinem Thriller Stille Quelle. Darin hängt alles an einer unscheinbaren Pflanze, die mehr kann, als irgendwer ahnt. Und an einer Lüge.\n\nHättest du das gedacht? Schreib 🌱 in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#pflanzen #biologie #natur #stillequelle #wissenschaftsthriller",
+      "fb_caption": "Pflanzen können nicht weglaufen. Aber sie können Hilfe holen. 🌽\n\nFrisst eine Raupe an einer Maispflanze, verströmt die Pflanze einen besonderen Duft. Der lockt winzige Schlupfwespen an. Sie legen ihre Eier in die Raupe, und das Problem erledigt sich. Forscher haben das schon 1990 im Fachjournal Science beschrieben.\n\nIch bin Biologe. Genau solche echte Wissenschaft steckt in meinem Thriller Stille Quelle. Darin hängt alles an einer unscheinbaren Pflanze, die mehr kann, als irgendwer ahnt. Und an einer Lüge.\n\nHättest du das gedacht? Schreib 🌱 in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#pflanzen #biologie #natur #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Wenn eine Raupe an Mais frisst, ruft die Pflanze um Hilfe. Sie verströmt einen Duft. Der lockt winzige Schlupfwespen an. Die legen ihre Eier in die Raupe. Forscher haben das schon vor über dreißig Jahren gezeigt. Unterschätze nie eine Pflanze. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-08-story",
+      "date": "2026-12-08",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-08/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-09-feed",
+      "date": "2026-12-09",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-09/slide_01.jpg",
+        "sq/posts/2026-12-09/slide_02.jpg",
+        "sq/posts/2026-12-09/slide_03.jpg",
+        "sq/posts/2026-12-09/slide_04.jpg",
+        "sq/posts/2026-12-09/slide_05.jpg",
+        "sq/posts/2026-12-09/slide_06.jpg",
+        "sq/posts/2026-12-09/slide_07.jpg"
+      ],
+      "caption": "Wie wird aus einem Tiervirus eine Gefahr für uns? 🦇\n\nIch bin Biologe und erkläre es dir in fünf Folien. Sachlich, ohne Panik. Wisch durch.\n\nGenau das habe ich für meinen Thriller Stille Quelle recherchiert: ein Virus aus dem Amazonas, eine Pandemie und eine unscheinbare Pflanze, die die Rettung sein könnte. Spannung, die auf echter Wissenschaft beruht.\n\nSpeichere dir das Karussell für später.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#zoonose #biologie #viren #stillequelle #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-09/fb.jpg",
+      "fb_caption": "Wie wird aus einem Tiervirus eine Gefahr für uns? 🦇\n\nIch bin Biologe und erkläre es dir kurz. Sachlich, ohne Panik: Viele Viren leben unbemerkt in Tieren. Kommt der Mensch ihnen zu nah, kann ein Virus überspringen. 6 von 10 bekannten Infektionskrankheiten des Menschen können von Tieren kommen.\n\nGenau das habe ich für meinen Thriller Stille Quelle recherchiert: ein Virus aus dem Amazonas, eine Pandemie und eine unscheinbare Pflanze, die die Rettung sein könnte. Spannung, die auf echter Wissenschaft beruht.\n\nSpeichere dir den Post für später.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#zoonose #biologie #viren #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-09-story",
+      "date": "2026-12-09",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-09/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-10-feed",
+      "date": "2026-12-10",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-10/reel.mp4"
+      ],
+      "caption": "Bananen wachsen auf Bäumen? Fast jeder glaubt das. 🍌\n\nWahr oder erfunden? Erfunden. Die Bananenpflanze ist kein Baum. Ihr Stamm ist ein Scheinstamm aus eng eingerollten Blattscheiden, ganz ohne Holz. Botanisch ist sie eine riesige Staude, eine der größten krautigen Pflanzen der Welt.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine Pflanze, die viel mehr ist, als sie scheint.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#wahroderfalsch #banane #botanik #stillequelle #biologie",
+      "fb_caption": "Bananen wachsen auf Bäumen? Fast jeder glaubt das. 🍌\n\nWahr oder erfunden? Erfunden. Die Bananenpflanze ist kein Baum. Ihr Stamm ist ein Scheinstamm aus eng eingerollten Blattscheiden, ganz ohne Holz. Botanisch ist sie eine riesige Staude, eine der größten krautigen Pflanzen der Welt.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine Pflanze, die viel mehr ist, als sie scheint.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#wahroderfalsch #banane #botanik #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Bananen wachsen auf Bäumen. Wahr oder erfunden? Was meinst du? ERFUNDEN. Die Bananenpflanze ist kein Baum. Ihr Stamm besteht nur aus eingerollten Blättern. Botanisch: eine riesige Staude. Was alle glauben, muss nicht stimmen. Genau darum geht es in diesem Thriller. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "regenwald_voegel.mp3",
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "erfunden",
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-10-story",
+      "date": "2026-12-10",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-10/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-11-feed",
+      "date": "2026-12-11",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-11/reel.mp4"
+      ],
+      "caption": "Bis zu 10.000 Substanzen. Am Ende oft nur ein einziges Medikament. 💊\n\nSo sieht die Suche nach neuen Wirkstoffen aus. Viele haben ihr Vorbild in der Natur: in Pflanzen, Pilzen oder Tiergiften. Vom ersten Test bis zur Zulassung vergehen meist mehr als zehn Jahre.\n\nUnd was, wenn eine Pandemie nicht so lange wartet? Genau darum geht es in meinem Thriller Stille Quelle: eine Botanikerin, ein Virus aus dem Amazonas und ein Wettlauf gegen die Zeit.\n\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nKommentiere QUELLE, und ich schick dir den Link.\n\n#medikamente #forschung #wissenschaft #stillequelle #thriller",
+      "fb_caption": "Bis zu 10.000 Substanzen. Am Ende oft nur ein einziges Medikament. 💊\n\nSo sieht die Suche nach neuen Wirkstoffen aus. Viele haben ihr Vorbild in der Natur: in Pflanzen, Pilzen oder Tiergiften. Vom ersten Test bis zur Zulassung vergehen meist mehr als zehn Jahre.\n\nUnd was, wenn eine Pandemie nicht so lange wartet? Genau darum geht es in meinem Thriller Stille Quelle: eine Botanikerin, ein Virus aus dem Amazonas und ein Wettlauf gegen die Zeit.\n\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#medikamente #forschung #wissenschaft #stillequelle #thriller",
+      "manychat": true,
+      "voiceover": true,
+      "voice_script": "Bis zu zehntausend Substanzen. Am Ende: oft nur ein Medikament. So sucht man neue Wirkstoffe. Viele haben ihr Vorbild in der Natur. Bis zur Zulassung vergehen meist mehr als zehn Jahre. Und was, wenn eine Pandemie nicht so lange wartet? Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-11-story",
+      "date": "2026-12-11",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-11/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-12-feed",
+      "date": "2026-12-12",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-12/slide_01.jpg",
+        "sq/posts/2026-12-12/slide_02.jpg",
+        "sq/posts/2026-12-12/slide_03.jpg",
+        "sq/posts/2026-12-12/slide_04.jpg",
+        "sq/posts/2026-12-12/slide_05.jpg",
+        "sq/posts/2026-12-12/slide_06.jpg",
+        "sq/posts/2026-12-12/slide_07.jpg"
+      ],
+      "caption": "Warum kommen fast alle Paranüsse aus dem wilden Wald? 🌰\n\nWeil die Paranuss den echten Regenwald braucht. Ihre Blüten öffnen nur kräftige Bienen, und deren Männchen brauchen wilde Orchideen. Die steinharte Frucht knackt fast nur ein Nagetier, das Aguti. Wisch durch, die ganze Geschichte steckt im Karussell.\n\nIm Regenwald hängt alles zusammen. Das ist auch der Kern meines Thrillers Stille Quelle: ein Virus aus dem Amazonas, und die Rettung wächst dort, wo niemand hinschaut.\n\nWer knackt an Weihnachten Paranüsse? Schreib 🌰 in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#paranuss #regenwald #biologie #stillequelle #amazonas",
+      "fb_image": "sq/posts/2026-12-12/fb.jpg",
+      "fb_caption": "Warum kommen fast alle Paranüsse aus dem wilden Wald? 🌰\n\nWeil die Paranuss den echten Regenwald braucht. Ihre Blüten öffnen nur kräftige Bienen, und deren Männchen brauchen wilde Orchideen. Die steinharte Frucht knackt fast nur ein Nagetier, das Aguti. Es vergräbt die Samen als Vorrat und vergisst einige. So wachsen neue Bäume.\n\nIm Regenwald hängt alles zusammen. Das ist auch der Kern meines Thrillers Stille Quelle: ein Virus aus dem Amazonas, und die Rettung wächst dort, wo niemand hinschaut.\n\nWer knackt an Weihnachten Paranüsse? Schreib 🌰 in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#paranuss #regenwald #biologie #stillequelle #amazonas",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-12-story",
+      "date": "2026-12-12",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-12/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-13-feed",
+      "date": "2026-12-13",
+      "kind": "feed",
+      "type": "image",
+      "files": [
+        "sq/posts/2026-12-13/feed.jpg"
+      ],
+      "caption": "Kennst du jemanden, auf den alle vier Punkte passen? Markier die Person. 🎁\n\nStille Quelle ist mein Thriller über eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will. Spannend erzählt, mit echter Wissenschaft dahinter, geschrieben von einem Biologen.\n\nAls Hardcover ein schönes Geschenk unterm Baum. Bestell rechtzeitig, damit es vor Weihnachten ankommt. Taschenbuch und E-Book gibt es natürlich auch.\nLink in der Bio.\n\n#buchgeschenk #weihnachtsgeschenk #thriller #stillequelle #geschenkidee",
+      "fb_caption": "Kennst du jemanden, auf den alle vier Punkte passen? Markier die Person. 🎁\n\nStille Quelle ist mein Thriller über eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will. Spannend erzählt, mit echter Wissenschaft dahinter, geschrieben von einem Biologen.\n\nAls Hardcover ein schönes Geschenk unterm Baum. Bestell rechtzeitig, damit es vor Weihnachten ankommt. Taschenbuch und E-Book gibt es natürlich auch.\nHier geht's zum Buch: https://www.amazon.de/dp/B0HM3PN21Q?maas=maas_adg_EF3FBA2D43AB678EB853C66C2786CDAD_afap_abs&ref_=aa_maas&tag=maas\n\n#buchgeschenk #weihnachtsgeschenk #thriller #stillequelle #geschenkidee",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-13-story",
+      "date": "2026-12-13",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-13/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
     }
   ]
 }
