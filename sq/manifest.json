@@ -1192,9 +1192,11 @@
       "voice_script": "",
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "freigegeben",
+      "status": "gepostet",
       "fb_post_id": "1475942118931806_122118640071533395",
-      "fb_posted_at": "2026-12-12T12:45:22+01:00"
+      "fb_posted_at": "2026-12-12T12:45:22+01:00",
+      "ig_post_id": "18087555356358514",
+      "ig_posted_at": "2026-12-12T19:26:57+01:00"
     },
     {
       "id": "2026-12-12-story",
@@ -1209,7 +1211,9 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "freigegeben"
+      "status": "gepostet",
+      "ig_post_id": "17923136889528523",
+      "ig_posted_at": "2026-12-12T19:26:57+01:00"
     },
     {
       "id": "2026-12-13-feed",
