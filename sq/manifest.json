@@ -1270,7 +1270,7 @@
         "herzschlag.mp3"
       ],
       "wahr_oder_erfunden": "erfunden",
-      "status": "entwurf",
+      "status": "freigegeben",
       "fb_manual": true
     },
     {
@@ -1286,7 +1286,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-15-feed",
@@ -1305,7 +1305,7 @@
         "herzschlag.mp3"
       ],
       "wahr_oder_erfunden": null,
-      "status": "entwurf",
+      "status": "freigegeben",
       "fb_manual": true
     },
     {
@@ -1321,7 +1321,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-16-feed",
@@ -1345,7 +1345,7 @@
       "voice_script": "",
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-16-story",
@@ -1360,7 +1360,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-17-feed",
@@ -1380,7 +1380,7 @@
         "herzschlag.mp3"
       ],
       "wahr_oder_erfunden": "wahr",
-      "status": "entwurf",
+      "status": "freigegeben",
       "fb_manual": true
     },
     {
@@ -1396,7 +1396,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-18-feed",
@@ -1415,7 +1415,7 @@
         "buch.mp3"
       ],
       "wahr_oder_erfunden": null,
-      "status": "entwurf",
+      "status": "freigegeben",
       "fb_manual": true
     },
     {
@@ -1431,7 +1431,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-19-feed",
@@ -1455,7 +1455,7 @@
       "voice_script": "",
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-19-story",
@@ -1470,7 +1470,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-20-feed",
@@ -1487,7 +1487,7 @@
       "voice_script": "",
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     },
     {
       "id": "2026-12-20-story",
@@ -1502,7 +1502,7 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "entwurf"
+      "status": "freigegeben"
     }
   ]
 }
