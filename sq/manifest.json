@@ -1252,6 +1252,257 @@
       "status": "gepostet",
       "ig_post_id": "17997756417119695",
       "ig_posted_at": "2026-12-13T19:26:38+01:00"
+    },
+    {
+      "id": "2026-12-14-feed",
+      "date": "2026-12-14",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-14/reel.mp4"
+      ],
+      "caption": "Hast du auch gelernt, dass der Weihnachtsstern hochgiftig ist? 🎄\n\nWahr oder erfunden? Erfunden. Nach Einschätzung des Giftinformationszentrums Erfurt ist er nicht hochgiftig. Wer davon isst, bekommt eher Übelkeit, Erbrechen oder Bauchweh. Harmlos ist er trotzdem nicht: Der Milchsaft reizt Haut und Augen. Also nicht essen, und Kinder, Katze und Hund lieber fernhalten.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine unscheinbare Pflanze, die zur gefährlichsten Entdeckung wird.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#wahroderfalsch #weihnachtsstern #pflanzen #stillequelle #biologie",
+      "fb_caption": "Hast du auch gelernt, dass der Weihnachtsstern hochgiftig ist? 🎄\n\nWahr oder erfunden? Erfunden. Nach Einschätzung des Giftinformationszentrums Erfurt ist er nicht hochgiftig. Wer davon isst, bekommt eher Übelkeit, Erbrechen oder Bauchweh. Harmlos ist er trotzdem nicht: Der Milchsaft reizt Haut und Augen. Also nicht essen, und Kinder, Katze und Hund lieber fernhalten.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine unscheinbare Pflanze, die zur gefährlichsten Entdeckung wird.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #weihnachtsstern #pflanzen #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Der Weihnachtsstern ist hochgiftig. Wahr oder erfunden? Was meinst du? Erfunden. Er ist nicht hochgiftig, reizt aber Magen, Haut und Augen. Trotzdem nicht essen. Was alle glauben, muss nicht stimmen. Genau darum geht es in diesem Thriller: um eine Lüge. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "erfunden",
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-14-story",
+      "date": "2026-12-14",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-14/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-15-feed",
+      "date": "2026-12-15",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-15/reel.mp4"
+      ],
+      "caption": "Dieses Krankenhaus wurde für eine Seuche gebaut, die nie kam. 🏥\n\nBerlin, 1710. In Ostpreußen wütet die Pest. Vor den Toren Berlins entsteht vorsorglich ein Pesthaus. Doch die Seuche verschont die Stadt. Aus dem Pesthaus wird ein Krankenhaus für Arme, und 1727 bekommt es seinen Namen: Charité.\n\nHeute ist die Charité ein Schauplatz meines Thrillers Stille Quelle. Hier kommt ein unbekanntes Virus aus dem Amazonas an. Was dann passiert, verrate ich nicht. Das musst du lesen.\n\nWarst du schon mal an der Charité? Schreib's in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#charite #berlin #geschichte #stillequelle #thriller",
+      "fb_caption": "Dieses Krankenhaus wurde für eine Seuche gebaut, die nie kam. 🏥\n\nBerlin, 1710. In Ostpreußen wütet die Pest. Vor den Toren Berlins entsteht vorsorglich ein Pesthaus. Doch die Seuche verschont die Stadt. Aus dem Pesthaus wird ein Krankenhaus für Arme, und 1727 bekommt es seinen Namen: Charité.\n\nHeute ist die Charité ein Schauplatz meines Thrillers Stille Quelle. Hier kommt ein unbekanntes Virus aus dem Amazonas an. Was dann passiert, verrate ich nicht. Das musst du lesen.\n\nWarst du schon mal an der Charité? Schreib's in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#charite #berlin #geschichte #stillequelle #thriller",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Dieses Krankenhaus wurde für eine Seuche gebaut, die nie kam. Berlin, siebzehnhundertzehn. Vor der Stadt entsteht ein Pesthaus. Doch die Pest verschont Berlin. Aus dem Pesthaus wird die Charité. In diesem Thriller kommt genau hier ein unbekanntes Virus an. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-15-story",
+      "date": "2026-12-15",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-15/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-16-feed",
+      "date": "2026-12-16",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-16/slide_01.jpg",
+        "sq/posts/2026-12-16/slide_02.jpg",
+        "sq/posts/2026-12-16/slide_03.jpg",
+        "sq/posts/2026-12-16/slide_04.jpg",
+        "sq/posts/2026-12-16/slide_05.jpg",
+        "sq/posts/2026-12-16/slide_06.jpg",
+        "sq/posts/2026-12-16/slide_07.jpg"
+      ],
+      "caption": "Wie hält man eine Pflanze für immer fest? 🌿\n\nMit Papier, Druck und Geduld. Botanikerinnen pressen, trocknen und archivieren Pflanzen als Herbarbelege. Weltweit liegen mehr als 400 Millionen davon in über 4.000 Herbarien. Wisch durch, ich zeig dir, wie das geht.\n\nIch bin Biologe, und genau dieses Handwerk steckt in Sofia, der Heldin meines Thrillers Stille Quelle. Eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Pflanze, die alles ändern könnte.\n\nSpeicher dir den Post für später.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#herbarium #botanik #biologie #stillequelle #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-16/fb.jpg",
+      "fb_caption": "Wie hält man eine Pflanze für immer fest? 🌿\n\nMit Papier, Druck und Geduld. Botanikerinnen pressen, trocknen und archivieren Pflanzen als Herbarbelege. Weltweit liegen mehr als 400 Millionen davon in über 4.000 Herbarien. Jedes Jahr kommen rund 2.000 neue Pflanzenarten dazu. Manche lagen vorher jahrzehntelang unerkannt im Herbar.\n\nIch bin Biologe, und genau dieses Handwerk steckt in Sofia, der Heldin meines Thrillers Stille Quelle. Eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Pflanze, die alles ändern könnte.\n\nSpeicher dir den Post für später.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#herbarium #botanik #biologie #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-16-story",
+      "date": "2026-12-16",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-16/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-17-feed",
+      "date": "2026-12-17",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-17/reel.mp4"
+      ],
+      "caption": "Diese Pflanze hat keine Wurzeln im Boden. Wahr oder erfunden? 🌿\n\nWahr. Die Mistel wächst oben im Baum. Sie bohrt sich in die Rinde und zapft dem Baum Wasser und Mineralstoffe ab. Photosynthese macht sie selbst, deshalb heißt sie Halbschmarotzer. Ihre klebrigen Samen bleiben an Vogelschnäbeln hängen und reisen so von Baum zu Baum.\n\nUnscheinbare Pflanzen können mehr, als man denkt. Darum geht es auch in meinem Thriller Stille Quelle: eine Botanikerin, ein Virus aus dem Amazonas und eine Pflanze, die alles ändern könnte.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nLink in der Bio.\n\n#wahroderfalsch #mistel #botanik #stillequelle #biologie",
+      "fb_caption": "Diese Pflanze hat keine Wurzeln im Boden. Wahr oder erfunden? 🌿\n\nWahr. Die Mistel wächst oben im Baum. Sie bohrt sich in die Rinde und zapft dem Baum Wasser und Mineralstoffe ab. Photosynthese macht sie selbst, deshalb heißt sie Halbschmarotzer. Ihre klebrigen Samen bleiben an Vogelschnäbeln hängen und reisen so von Baum zu Baum.\n\nUnscheinbare Pflanzen können mehr, als man denkt. Darum geht es auch in meinem Thriller Stille Quelle: eine Botanikerin, ein Virus aus dem Amazonas und eine Pflanze, die alles ändern könnte.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als Hardcover, Taschenbuch oder E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #mistel #botanik #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Diese Pflanze hat keine Wurzeln im Boden. Wahr oder erfunden? Wahr. Die Mistel wächst im Baum. Sie zapft ihm Wasser und Mineralstoffe ab. Vögel tragen ihre klebrigen Samen von Baum zu Baum. In diesem Thriller kann eine unscheinbare Pflanze alles ändern. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "drossel.mp3",
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "wahr",
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-17-story",
+      "date": "2026-12-17",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-17/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-18-feed",
+      "date": "2026-12-18",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-18/reel.mp4"
+      ],
+      "caption": "Noch kein Geschenk für den Thrillerfan? 🎁\n\nMein Thriller Stille Quelle: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will. Geschrieben von mir, einem Biologen, mit echter Wissenschaft dahinter.\n\nAls Hardcover oder Taschenbuch passt es perfekt unter den Baum. Bestell jetzt, damit es rechtzeitig ankommt. Den voraussichtlichen Liefertermin zeigt dir Amazon direkt beim Bestellen.\n\nKommentiere QUELLE, und ich schick dir den Link.\n\n#buchgeschenk #lastminute #thriller #stillequelle #weihnachten",
+      "fb_caption": "Noch kein Geschenk für den Thrillerfan? 🎁\n\nMein Thriller Stille Quelle: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will. Geschrieben von mir, einem Biologen, mit echter Wissenschaft dahinter.\n\nAls Hardcover oder Taschenbuch passt es perfekt unter den Baum. Bestell jetzt, damit es rechtzeitig ankommt. Den voraussichtlichen Liefertermin zeigt dir Amazon direkt beim Bestellen.\n\nHol dir Stille Quelle als Hardcover oder Taschenbuch.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#buchgeschenk #lastminute #thriller #stillequelle #weihnachten",
+      "manychat": true,
+      "voiceover": true,
+      "voice_script": "Noch kein Geschenk für den Thrillerfan? Eine Botanikerin. Ein Virus aus dem Amazonas. Und eine Lüge. Geschrieben von einem Biologen. Mit echter Wissenschaft. Als Hardcover oder Taschenbuch. Bestell jetzt, damit es rechtzeitig unterm Baum liegt. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "buch.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-18-story",
+      "date": "2026-12-18",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-18/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-19-feed",
+      "date": "2026-12-19",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-19/slide_01.jpg",
+        "sq/posts/2026-12-19/slide_02.jpg",
+        "sq/posts/2026-12-19/slide_03.jpg",
+        "sq/posts/2026-12-19/slide_04.jpg",
+        "sq/posts/2026-12-19/slide_05.jpg",
+        "sq/posts/2026-12-19/slide_06.jpg",
+        "sq/posts/2026-12-19/slide_07.jpg"
+      ],
+      "caption": "Was würdest du für eine Pflanze riskieren? 🌿\n\nDas ist Sofia. Botanikerin aus Heidelberg, ein ruhiges Leben, ein Verlobter mit Plan. Dann führt eine Expedition sie in den Amazonas. Wisch durch und lern sie kennen, alles ohne Spoiler.\n\nSofia ist die Heldin meines Thrillers Stille Quelle. Ein Virus, eine unscheinbare Heilpflanze und eine Lüge. Wenn du wissen willst, was sie findet, fang heute Abend an zu lesen.\n\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#stillequelle #buchcharaktere #thriller #bookstagram #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-19/fb.jpg",
+      "fb_caption": "Was würdest du für eine Pflanze riskieren? 🌿\n\nDas ist Sofia. Botanikerin aus Heidelberg, ein ruhiges Leben, ein Verlobter mit Plan. Dann führt eine Expedition sie in den Amazonas. Dort trifft sie Fotograf Tom, und nichts bleibt, wie es war.\n\nSofia ist die Heldin meines Thrillers Stille Quelle. Ein Virus, eine unscheinbare Heilpflanze und eine Lüge. Wenn du wissen willst, was sie findet, fang heute Abend an zu lesen.\n\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#stillequelle #buchcharaktere #thriller #bookstagram #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-19-story",
+      "date": "2026-12-19",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-19/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-20-feed",
+      "date": "2026-12-20",
+      "kind": "feed",
+      "type": "image",
+      "files": [
+        "sq/posts/2026-12-20/feed.jpg"
+      ],
+      "caption": "Vierter Advent, und ein Geschenk fehlt noch? 🕯️\n\nKein Problem. Stille Quelle als E-Book ist in Sekunden auf dem Kindle. Und mit Kindle Unlimited liest du es ohne Aufpreis.\n\nMein Thriller für alle, die Spannung mit echter Wissenschaft mögen: eine Botanikerin, ein Virus aus dem Amazonas und eine Lüge. Genau richtig für die ruhigen Tage zwischen den Jahren.\n\nHol dir Stille Quelle jetzt als E-Book. Taschenbuch und Hardcover gibt es natürlich auch.\nLink in der Bio.\n\n#advent #ebook #kindleunlimited #stillequelle #lesetipp",
+      "fb_caption": "Vierter Advent, und ein Geschenk fehlt noch? 🕯️\n\nKein Problem. Stille Quelle als E-Book ist in Sekunden auf dem Kindle. Und mit Kindle Unlimited liest du es ohne Aufpreis.\n\nMein Thriller für alle, die Spannung mit echter Wissenschaft mögen: eine Botanikerin, ein Virus aus dem Amazonas und eine Lüge. Genau richtig für die ruhigen Tage zwischen den Jahren.\n\nHol dir Stille Quelle jetzt als E-Book. Taschenbuch und Hardcover gibt es natürlich auch.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#advent #ebook #kindleunlimited #stillequelle #lesetipp",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-20-story",
+      "date": "2026-12-20",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-20/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
     }
   ]
 }
