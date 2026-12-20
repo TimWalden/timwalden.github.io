@@ -1517,7 +1517,8 @@
       "wahr_oder_erfunden": null,
       "status": "freigegeben",
       "fb_post_id": "1475942118931806_122120327127533395",
-      "fb_posted_at": "2026-12-20T12:45:38+01:00"
+      "fb_posted_at": "2026-12-20T12:45:38+01:00",
+      "ig_error": "2026-12-20 19:27 CET: Instagram nicht in Windsor.ai verbunden ('No instagram accounts are configured'); Free-Plan-Limit 1 Konto ist durch Facebook belegt. Nicht gepostet."
     },
     {
       "id": "2026-12-20-story",
@@ -1532,7 +1533,8 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "ig_error": "2026-12-20 19:27 CET: Instagram nicht in Windsor.ai verbunden ('No instagram accounts are configured'); Free-Plan-Limit 1 Konto ist durch Facebook belegt. Nicht gepostet."
     },
     {
       "id": "2026-12-21-feed",
