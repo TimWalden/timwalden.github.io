@@ -1533,6 +1533,251 @@
       "sfx": [],
       "wahr_oder_erfunden": null,
       "status": "freigegeben"
+    },
+    {
+      "id": "2026-12-21-feed",
+      "date": "2026-12-21",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-21/reel.mp4"
+      ],
+      "caption": "Zwischen den Jahren steht die Zeit still. ❄️\n\nKein Termin, keine Mails. Nur du, eine Decke und ein Buch, das dich nicht schlafen lässt. Genau dafür habe ich Stille Quelle geschrieben.\n\nMein Thriller: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will. Geschrieben von mir, einem Biologen, mit echter Wissenschaft dahinter.\n\nWas liest du zwischen den Jahren? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#zwischendenjahren #lesezeit #thriller #stillequelle #bookstagram",
+      "fb_caption": "Zwischen den Jahren steht die Zeit still. ❄️\n\nKein Termin, keine Mails. Nur du, eine Decke und ein Buch, das dich nicht schlafen lässt. Genau dafür habe ich Stille Quelle geschrieben.\n\nMein Thriller: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will. Geschrieben von mir, einem Biologen, mit echter Wissenschaft dahinter.\n\nWas liest du zwischen den Jahren? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#zwischendenjahren #lesezeit #thriller #stillequelle #bookstagram",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Zwischen den Jahren steht die Zeit still. Kein Termin. Keine Mails. Nur du, eine Decke und ein Buch, das dich nicht schlafen lässt. Ein Virus aus dem Amazonas. Eine Botanikerin. Und eine Lüge. Geschrieben von einem Biologen. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-21-story",
+      "date": "2026-12-21",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-21/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-22-feed",
+      "date": "2026-12-22",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-22/reel.mp4"
+      ],
+      "caption": "Liegt bei dir auch eine Schale Erdnüsse auf dem Tisch? 🥜\n\nWahr oder erfunden: Die Erdnuss ist eine Nuss. Erfunden. Botanisch ist sie eine Hülsenfrucht, verwandt mit Erbse und Bohne. Nach der Blüte wachsen ihre Fruchtstiele in den Boden, und dort reifen die Früchte. Daher der Name.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine Pflanze, die viel mehr ist, als sie scheint.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#wahroderfalsch #erdnuss #botanik #stillequelle #biologie",
+      "fb_caption": "Liegt bei dir auch eine Schale Erdnüsse auf dem Tisch? 🥜\n\nWahr oder erfunden: Die Erdnuss ist eine Nuss. Erfunden. Botanisch ist sie eine Hülsenfrucht, verwandt mit Erbse und Bohne. Nach der Blüte wachsen ihre Fruchtstiele in den Boden, und dort reifen die Früchte. Daher der Name.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge. Und um eine Pflanze, die viel mehr ist, als sie scheint.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #erdnuss #botanik #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Die Erdnuss ist eine Nuss. Wahr oder erfunden? Erfunden. Sie ist eine Hülsenfrucht, wie Erbse und Bohne. Ihre Früchte reifen unter der Erde. Was alle glauben, muss nicht stimmen. Genau darum geht es in diesem Thriller: um eine Lüge. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "erfunden",
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-22-story",
+      "date": "2026-12-22",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-22/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-23-feed",
+      "date": "2026-12-23",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-23/slide_01.jpg",
+        "sq/posts/2026-12-23/slide_02.jpg",
+        "sq/posts/2026-12-23/slide_03.jpg",
+        "sq/posts/2026-12-23/slide_04.jpg",
+        "sq/posts/2026-12-23/slide_05.jpg",
+        "sq/posts/2026-12-23/slide_06.jpg",
+        "sq/posts/2026-12-23/slide_07.jpg"
+      ],
+      "caption": "Sofias Stadt hat einen der ältesten botanischen Gärten der Welt. 🌿\n\nHeidelberg, 1593: Alles beginnt als Heilpflanzengarten in der Nähe des Schlosses. Sechs Umzüge, ein Krieg, ein Neuanfang. Wisch durch, die Geschichte ist erstaunlich.\n\nHeilpflanzen, Tropen, Geduld: Aus genau diesem Stoff ist Sofia, die Botanikerin in meinem Thriller Stille Quelle. Bis ein Virus aus dem Amazonas alles verändert.\n\nWarst du schon mal im Botanischen Garten Heidelberg? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#heidelberg #botanischergarten #botanik #stillequelle #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-23/fb.jpg",
+      "fb_video": "sq/posts/2026-12-23/fb_video.mp4",
+      "fb_caption": "Sofias Stadt hat einen der ältesten botanischen Gärten der Welt. 🌿\n\nHeidelberg, 1593: Alles beginnt als Heilpflanzengarten in der Nähe des Schlosses. Sechs Umzüge, ein Krieg, ein Neuanfang. 1945 wurden alle Gewächshäuser zerstört, ab 1960 wuchs die Sammlung neu: Sukkulenten, Bromelien, tropische Orchideen.\n\nHeilpflanzen, Tropen, Geduld: Aus genau diesem Stoff ist Sofia, die Botanikerin in meinem Thriller Stille Quelle. Bis ein Virus aus dem Amazonas alles verändert.\n\nWarst du schon mal im Botanischen Garten Heidelberg? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#heidelberg #botanischergarten #botanik #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-23-story",
+      "date": "2026-12-23",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-23/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-24-feed",
+      "date": "2026-12-24",
+      "kind": "feed",
+      "type": "image",
+      "files": [
+        "sq/posts/2026-12-24/feed.jpg"
+      ],
+      "caption": "Frohe Weihnachten. 🕯️\n\nDanke, dass du dieses Jahr dabei warst. Für jeden Kommentar, jedes Teilen und jede Nachricht zu Stille Quelle. Dass mein Buch bei euch angekommen ist, ist für mich das schönste Geschenk.\n\nIch wünsche dir ruhige Tage mit Menschen, die dir guttun. Und vielleicht mit einem guten Buch.\n\nTim\n\n#froheweihnachten #autorenleben #stillequelle #danke #selfpublishing",
+      "fb_caption": "Frohe Weihnachten. 🕯️\n\nDanke, dass du dieses Jahr dabei warst. Für jeden Kommentar, jedes Teilen und jede Nachricht zu Stille Quelle. Dass mein Buch bei euch angekommen ist, ist für mich das schönste Geschenk.\n\nIch wünsche dir ruhige Tage mit Menschen, die dir guttun. Und vielleicht mit einem guten Buch.\n\nTim\n\n#froheweihnachten #autorenleben #stillequelle #danke #selfpublishing",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-24-story",
+      "date": "2026-12-24",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-24/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-25-feed",
+      "date": "2026-12-25",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-25/reel.mp4"
+      ],
+      "caption": "Dein Weihnachtsbaum ist älter als ein Erstklässler. Wahr oder erfunden? 🎄\n\nWahr. Ein typischer Weihnachtsbaum wächst erst ein paar Jahre in der Baumschule und dann noch sechs bis acht Jahre auf dem Feld, bis er groß genug für dein Wohnzimmer ist. Jahre Geduld für ein paar Wochen Glanz.\n\nAls Biologe staune ich jedes Jahr darüber. In meinem Thriller Stille Quelle zählt jede Pflanze: eine Botanikerin, ein Virus aus dem Amazonas und eine unscheinbare Pflanze, die alles ändern könnte.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#wahroderfalsch #weihnachtsbaum #biologie #stillequelle #weihnachten",
+      "fb_caption": "Dein Weihnachtsbaum ist älter als ein Erstklässler. Wahr oder erfunden? 🎄\n\nWahr. Ein typischer Weihnachtsbaum wächst erst ein paar Jahre in der Baumschule und dann noch sechs bis acht Jahre auf dem Feld, bis er groß genug für dein Wohnzimmer ist. Jahre Geduld für ein paar Wochen Glanz.\n\nAls Biologe staune ich jedes Jahr darüber. In meinem Thriller Stille Quelle zählt jede Pflanze: eine Botanikerin, ein Virus aus dem Amazonas und eine unscheinbare Pflanze, die alles ändern könnte.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #weihnachtsbaum #biologie #stillequelle #weihnachten",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Dein Weihnachtsbaum ist älter als ein Erstklässler. Wahr oder erfunden? Wahr. Erst wächst er in der Baumschule. Dann sechs bis acht Jahre auf dem Feld. Jahre Geduld für ein paar Wochen Glanz. In diesem Thriller zählt jede Pflanze. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "wahr",
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-25-story",
+      "date": "2026-12-25",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-25/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-26-feed",
+      "date": "2026-12-26",
+      "kind": "feed",
+      "type": "image",
+      "files": [
+        "sq/posts/2026-12-26/feed.jpg"
+      ],
+      "caption": "Neuer Kindle unterm Baum? 📖\n\nDann such nicht lange nach dem ersten Buch. Stille Quelle ist in Sekunden auf deinem Gerät, und mit Kindle Unlimited liest du es ohne Aufpreis.\n\nMein Thriller: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge. Spannung mit echter Wissenschaft, geschrieben von einem Biologen. Perfekt für die freien Tage.\n\nKommentiere QUELLE, und ich schick dir den Link.\n\n#neuerkindle #kindleunlimited #ebook #stillequelle #thriller",
+      "fb_caption": "Neuer Kindle unterm Baum? 📖\n\nDann such nicht lange nach dem ersten Buch. Stille Quelle ist in Sekunden auf deinem Gerät, und mit Kindle Unlimited liest du es ohne Aufpreis.\n\nMein Thriller: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge. Spannung mit echter Wissenschaft, geschrieben von einem Biologen. Perfekt für die freien Tage.\n\nHol dir Stille Quelle als E-Book.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#neuerkindle #kindleunlimited #ebook #stillequelle #thriller",
+      "manychat": true,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-26-story",
+      "date": "2026-12-26",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-26/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-27-feed",
+      "date": "2026-12-27",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-27/reel.mp4"
+      ],
+      "caption": "Dieses Virus ist größer als manche Bakterien. 🦠\n\nPandoravirus wurde 2013 im Schlamm einer Flussmündung in Chile entdeckt. Es ist rund ein Tausendstel Millimeter lang und befällt Amöben. Lange galt: Viren sind winzig. Riesenviren haben das auf den Kopf gestellt.\n\nAls Biologe finde ich genau das spannend: Die Natur hält sich nicht an unsere Regeln. In meinem Thriller Stille Quelle kommt ein unbekanntes Virus aus dem Amazonas. Und niemand weiß, womit man es zu tun hat.\n\nWusstest du, dass es Riesenviren gibt? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#virologie #riesenvirus #wissenschaft #stillequelle #biologie",
+      "fb_caption": "Dieses Virus ist größer als manche Bakterien. 🦠\n\nPandoravirus wurde 2013 im Schlamm einer Flussmündung in Chile entdeckt. Es ist rund ein Tausendstel Millimeter lang und befällt Amöben. Lange galt: Viren sind winzig. Riesenviren haben das auf den Kopf gestellt.\n\nAls Biologe finde ich genau das spannend: Die Natur hält sich nicht an unsere Regeln. In meinem Thriller Stille Quelle kommt ein unbekanntes Virus aus dem Amazonas. Und niemand weiß, womit man es zu tun hat.\n\nWusstest du, dass es Riesenviren gibt? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#virologie #riesenvirus #wissenschaft #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Dieses Virus ist größer als manche Bakterien. Pandoravirus. Entdeckt im Schlamm einer Flussmündung in Chile. Rund ein Tausendstel Millimeter lang. Lange galt: Viren sind winzig. In diesem Thriller kommt ein unbekanntes Virus aus dem Amazonas. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf",
+      "fb_manual": true
+    },
+    {
+      "id": "2026-12-27-story",
+      "date": "2026-12-27",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-27/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
     }
   ]
 }
