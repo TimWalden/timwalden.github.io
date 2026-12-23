@@ -1620,8 +1620,24 @@
       "id": "2026-12-23-feed",
       "date": "2026-12-23",
       "kind": "feed",
-      "type": "carousel",
+      "type": "reel",
       "files": [
+        "sq/posts/2026-12-23/reel.mp4"
+      ],
+      "caption": "Sofias Stadt hat einen der ältesten botanischen Gärten der Welt. 🌿\n\nHeidelberg, 1593: Alles beginnt als Heilpflanzengarten in der Nähe des Schlosses. Sechs Umzüge, ein Krieg, ein Neuanfang. Die Geschichte ist erstaunlich.\n\nHeilpflanzen, Tropen, Geduld: Aus genau diesem Stoff ist Sofia, die Botanikerin in meinem Thriller Stille Quelle. Bis ein Virus aus dem Amazonas alles verändert.\n\nWarst du schon mal im Botanischen Garten Heidelberg? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#heidelberg #botanischergarten #botanik #stillequelle #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-23/fb.jpg",
+      "fb_video": "sq/posts/2026-12-23/reel.mp4",
+      "fb_caption": "Sofias Stadt hat einen der ältesten botanischen Gärten der Welt. 🌿\n\nHeidelberg, 1593: Alles beginnt als Heilpflanzengarten in der Nähe des Schlosses. Sechs Umzüge, ein Krieg, ein Neuanfang. 1945 wurden alle Gewächshäuser zerstört, ab 1960 wuchs die Sammlung neu: Sukkulenten, Bromelien, tropische Orchideen.\n\nHeilpflanzen, Tropen, Geduld: Aus genau diesem Stoff ist Sofia, die Botanikerin in meinem Thriller Stille Quelle. Bis ein Virus aus dem Amazonas alles verändert.\n\nWarst du schon mal im Botanischen Garten Heidelberg? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#heidelberg #botanischergarten #botanik #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "freigegeben",
+      "fb_manual": true,
+      "carousel_files": [
         "sq/posts/2026-12-23/slide_01.jpg",
         "sq/posts/2026-12-23/slide_02.jpg",
         "sq/posts/2026-12-23/slide_03.jpg",
@@ -1630,17 +1646,7 @@
         "sq/posts/2026-12-23/slide_06.jpg",
         "sq/posts/2026-12-23/slide_07.jpg"
       ],
-      "caption": "Sofias Stadt hat einen der ältesten botanischen Gärten der Welt. 🌿\n\nHeidelberg, 1593: Alles beginnt als Heilpflanzengarten in der Nähe des Schlosses. Sechs Umzüge, ein Krieg, ein Neuanfang. Wisch durch, die Geschichte ist erstaunlich.\n\nHeilpflanzen, Tropen, Geduld: Aus genau diesem Stoff ist Sofia, die Botanikerin in meinem Thriller Stille Quelle. Bis ein Virus aus dem Amazonas alles verändert.\n\nWarst du schon mal im Botanischen Garten Heidelberg? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#heidelberg #botanischergarten #botanik #stillequelle #wissenschaftsthriller",
-      "fb_image": "sq/posts/2026-12-23/fb.jpg",
-      "fb_video": "sq/posts/2026-12-23/fb_video.mp4",
-      "fb_caption": "Sofias Stadt hat einen der ältesten botanischen Gärten der Welt. 🌿\n\nHeidelberg, 1593: Alles beginnt als Heilpflanzengarten in der Nähe des Schlosses. Sechs Umzüge, ein Krieg, ein Neuanfang. 1945 wurden alle Gewächshäuser zerstört, ab 1960 wuchs die Sammlung neu: Sukkulenten, Bromelien, tropische Orchideen.\n\nHeilpflanzen, Tropen, Geduld: Aus genau diesem Stoff ist Sofia, die Botanikerin in meinem Thriller Stille Quelle. Bis ein Virus aus dem Amazonas alles verändert.\n\nWarst du schon mal im Botanischen Garten Heidelberg? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#heidelberg #botanischergarten #botanik #stillequelle #wissenschaftsthriller",
-      "manychat": false,
-      "voiceover": false,
-      "voice_script": "",
-      "sfx": [],
-      "wahr_oder_erfunden": null,
-      "status": "freigegeben",
-      "fb_manual": true
+      "musik": true
     },
     {
       "id": "2026-12-23-story",
