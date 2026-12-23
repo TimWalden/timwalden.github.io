@@ -1646,7 +1646,9 @@
         "sq/posts/2026-12-23/slide_06.jpg",
         "sq/posts/2026-12-23/slide_07.jpg"
       ],
-      "musik": true
+      "musik": true,
+      "ig_post_id": "18166322539498425",
+      "ig_posted_at": "2026-12-23T19:27:40+01:00"
     },
     {
       "id": "2026-12-23-story",
@@ -1661,7 +1663,9 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "freigegeben"
+      "status": "gepostet",
+      "ig_post_id": "18000311036846994",
+      "ig_posted_at": "2026-12-23T19:27:40+01:00"
     },
     {
       "id": "2026-12-24-feed",
