@@ -1683,7 +1683,7 @@
       "sfx": [],
       "wahr_oder_erfunden": null,
       "status": "freigegeben",
-      "fb_error": "2026-12-24 12:45, 2 Versuche: No facebook_organic accounts are configured (Facebook-Seite in Windsor.ai nicht mehr verbunden; Free-Tarif: 1 Konto, belegt durch Instagram)"
+      "fb_manual": true
     },
     {
       "id": "2026-12-24-story",
