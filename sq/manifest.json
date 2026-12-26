@@ -1758,7 +1758,8 @@
       "voice_script": "",
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "fb_manual": true
     },
     {
       "id": "2026-12-26-story",
