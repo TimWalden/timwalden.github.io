@@ -1818,6 +1818,254 @@
       "status": "gepostet",
       "ig_post_id": "18166099651561326",
       "ig_posted_at": "2026-12-27T19:27:56+01:00"
+    },
+    {
+      "id": "2026-12-28-feed",
+      "date": "2026-12-28",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2026-12-28/slide_01.jpg",
+        "sq/posts/2026-12-28/slide_02.jpg",
+        "sq/posts/2026-12-28/slide_03.jpg",
+        "sq/posts/2026-12-28/slide_04.jpg",
+        "sq/posts/2026-12-28/slide_05.jpg",
+        "sq/posts/2026-12-28/slide_06.jpg",
+        "sq/posts/2026-12-28/slide_07.jpg"
+      ],
+      "caption": "Ein Jahr. Ein Buch. Und viel mehr, als ich erwartet hätte. 🌿\n\nAm Anfang stand eine Frage: Was, wenn die Rettung längst wächst und niemand sie beachtet? Daraus wurde mein erster Thriller. Im Oktober kamen E-Book und Taschenbuch, im November das Hardcover. Und 2027 geht es weiter. Wisch durch.\n\nDanke an alle, die Stille Quelle gelesen, geteilt oder mir geschrieben haben. Und wenn du neu hier bist: Dich erwarten eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge. Echte Wissenschaft, geschrieben von einem Biologen.\n\nWas war dein Buch des Jahres? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#jahresrueckblick #autorenleben #selfpublishing #stillequelle #wissenschaftsthriller",
+      "fb_image": "sq/posts/2026-12-28/fb.jpg",
+      "fb_video": "sq/posts/2026-12-28/fb_video.mp4",
+      "fb_caption": "Ein Jahr. Ein Buch. Und viel mehr, als ich erwartet hätte. 🌿\n\nAm Anfang stand eine Frage: Was, wenn die Rettung längst wächst und niemand sie beachtet? Daraus wurde mein erster Thriller. Im Oktober kamen E-Book und Taschenbuch, im November das Hardcover. Und 2027 geht es weiter.\n\nDanke an alle, die Stille Quelle gelesen, geteilt oder mir geschrieben haben. Und wenn du neu hier bist: Dich erwarten eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge. Echte Wissenschaft, geschrieben von einem Biologen.\n\nWas war dein Buch des Jahres? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#jahresrueckblick #autorenleben #selfpublishing #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-28-story",
+      "date": "2026-12-28",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-28/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-29-feed",
+      "date": "2026-12-29",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-29/reel.mp4"
+      ],
+      "caption": "Eines der gefährlichsten Viren der Welt heißt wie eine deutsche Stadt. 🦠\n\nMarburg, August 1967. Labormitarbeiter werden plötzlich schwer krank. Sie hatten mit Affen aus Uganda gearbeitet, für die Herstellung eines Impfstoffs. In Marburg, Frankfurt und Belgrad stecken sich 31 Menschen an, sieben sterben. Der Erreger war völlig unbekannt. Heute heißt er Marburg-Virus und gilt als enger Verwandter von Ebola.\n\nEin fremdes Virus, das plötzlich mitten in Deutschland ist: Genau diese Vorstellung steckt in meinem Thriller Stille Quelle. Nur kommt das Virus dort aus dem Amazonas. Und jemand lügt.\n\nKanntest du die Geschichte hinter dem Namen? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#virologie #marburg #medizingeschichte #stillequelle #wissenschaftsthriller",
+      "fb_caption": "Eines der gefährlichsten Viren der Welt heißt wie eine deutsche Stadt. 🦠\n\nMarburg, August 1967. Labormitarbeiter werden plötzlich schwer krank. Sie hatten mit Affen aus Uganda gearbeitet, für die Herstellung eines Impfstoffs. In Marburg, Frankfurt und Belgrad stecken sich 31 Menschen an, sieben sterben. Der Erreger war völlig unbekannt. Heute heißt er Marburg-Virus und gilt als enger Verwandter von Ebola.\n\nEin fremdes Virus, das plötzlich mitten in Deutschland ist: Genau diese Vorstellung steckt in meinem Thriller Stille Quelle. Nur kommt das Virus dort aus dem Amazonas. Und jemand lügt.\n\nKanntest du die Geschichte hinter dem Namen? Schreib's in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#virologie #marburg #medizingeschichte #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Eines der gefährlichsten Viren der Welt heißt wie eine deutsche Stadt. Marburg, August neunzehnhundertsiebenundsechzig. Labormitarbeiter werden plötzlich schwer krank. Sie hatten mit Affen aus Uganda gearbeitet. Einunddreißig Menschen stecken sich an. Sieben sterben. In diesem Thriller kommt das Virus aus dem Amazonas. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-29-story",
+      "date": "2026-12-29",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-29/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-30-feed",
+      "date": "2026-12-30",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-30/reel.mp4"
+      ],
+      "caption": "Bald kannst du Stille Quelle hören. 🎧\n\nIm Frühjahr 2027 erscheint mein Thriller als Hörbuch. Gesprochen von einer KI-Stimme, die ich dafür ausgewählt habe. Folg mir, dann verpasst du den Start nicht.\n\nSo lange willst du nicht warten? Dann lies ihn jetzt: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will.\n\nLiest du lieber oder hörst du lieber? Schreib 📖 oder 🎧 in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#hoerbuch #thriller #amazonas #stillequelle #wissenschaftsthriller",
+      "fb_caption": "Bald kannst du Stille Quelle hören. 🎧\n\nIm Frühjahr 2027 erscheint mein Thriller als Hörbuch. Gesprochen von einer KI-Stimme, die ich dafür ausgewählt habe. Folg mir, dann verpasst du den Start nicht.\n\nSo lange willst du nicht warten? Dann lies ihn jetzt: eine Botanikerin aus Heidelberg, ein Virus aus dem Amazonas und eine Lüge, die jemand um jeden Preis verbergen will.\n\nLiest du lieber oder hörst du lieber? Schreib 📖 oder 🎧 in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#hoerbuch #thriller #amazonas #stillequelle #wissenschaftsthriller",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Hörst du das? Hier beginnt die Geschichte. Tief im Regenwald, am Amazonas. Eine Botanikerin. Ein Virus. Und eine Lüge. Im Frühjahr zweitausendsiebenundzwanzig kommt dieser Thriller als Hörbuch. So lange willst du nicht warten? Dann lies ihn jetzt. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "regenwald_voegel.mp3",
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-30-story",
+      "date": "2026-12-30",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-30/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-31-feed",
+      "date": "2026-12-31",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2026-12-31/reel.mp4"
+      ],
+      "caption": "Hast du heute auch einen Glücksklee verschenkt? 🍀\n\nWahr oder erfunden: Der Glücksklee zu Silvester ist ein Klee. Erfunden. Im Topf wächst meist ein Sauerklee aus Mexiko, Oxalis tetraphylla. Er gehört zu einer ganz anderen Pflanzenfamilie, und vier Blättchen sind bei ihm normal. Beim echten Klee ist ein vierblättriges Blatt eine seltene Ausnahme. Glück bringt er hoffentlich trotzdem.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge, ein Virus aus dem Amazonas und eine Pflanze, die niemand beachtet.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare. Und komm gut ins neue Jahr!\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#wahroderfalsch #gluecksklee #silvester #stillequelle #botanik",
+      "fb_caption": "Hast du heute auch einen Glücksklee verschenkt? 🍀\n\nWahr oder erfunden: Der Glücksklee zu Silvester ist ein Klee. Erfunden. Im Topf wächst meist ein Sauerklee aus Mexiko, Oxalis tetraphylla. Er gehört zu einer ganz anderen Pflanzenfamilie, und vier Blättchen sind bei ihm normal. Beim echten Klee ist ein vierblättriges Blatt eine seltene Ausnahme. Glück bringt er hoffentlich trotzdem.\n\nWas alle glauben, muss nicht stimmen. Genau darum geht es in meinem Thriller Stille Quelle: um eine Lüge, ein Virus aus dem Amazonas und eine Pflanze, die niemand beachtet.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare. Und komm gut ins neue Jahr!\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #gluecksklee #silvester #stillequelle #botanik",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Der Glücksklee zu Silvester ist ein Klee. Wahr oder erfunden? Was meinst du? Erfunden. Er ist ein Sauerklee und stammt aus Mexiko. Vier Blättchen sind bei ihm ganz normal. Echter Klee hat fast immer nur drei. Was alle glauben, muss nicht stimmen. Genau darum geht es in diesem Thriller: um eine Lüge. Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "erfunden",
+      "status": "entwurf"
+    },
+    {
+      "id": "2026-12-31-story",
+      "date": "2026-12-31",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2026-12-31/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2027-01-01-feed",
+      "date": "2027-01-01",
+      "kind": "feed",
+      "type": "image",
+      "files": [
+        "sq/posts/2027-01-01/feed.jpg"
+      ],
+      "caption": "Frohes neues Jahr! 🎉\n\nWie viele Bücher willst du 2027 lesen? Schreib deine Zahl in die Kommentare.\n\nWenn dir Buch Nr. 1 noch fehlt: Stille Quelle ist mein Thriller über eine Botanikerin, ein Virus aus dem Amazonas und eine unscheinbare Pflanze, die alles ändern könnte. Dazu eine Lüge, die jemand um jeden Preis verbergen will. Echte Wissenschaft, geschrieben von einem Biologen. Als E-Book kannst du heute noch anfangen.\n\nKommentiere QUELLE, und ich schick dir den Link.\n\n#leseziel2027 #neujahr #lesetipp #stillequelle #thriller",
+      "fb_caption": "Frohes neues Jahr! 🎉\n\nWie viele Bücher willst du 2027 lesen? Schreib deine Zahl in die Kommentare.\n\nWenn dir Buch Nr. 1 noch fehlt: Stille Quelle ist mein Thriller über eine Botanikerin, ein Virus aus dem Amazonas und eine unscheinbare Pflanze, die alles ändern könnte. Dazu eine Lüge, die jemand um jeden Preis verbergen will. Echte Wissenschaft, geschrieben von einem Biologen. Als E-Book kannst du heute noch anfangen.\n\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#leseziel2027 #neujahr #lesetipp #stillequelle #thriller",
+      "manychat": true,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2027-01-01-story",
+      "date": "2027-01-01",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2027-01-01/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2027-01-02-feed",
+      "date": "2027-01-02",
+      "kind": "feed",
+      "type": "carousel",
+      "files": [
+        "sq/posts/2027-01-02/slide_01.jpg",
+        "sq/posts/2027-01-02/slide_02.jpg",
+        "sq/posts/2027-01-02/slide_03.jpg",
+        "sq/posts/2027-01-02/slide_04.jpg",
+        "sq/posts/2027-01-02/slide_05.jpg",
+        "sq/posts/2027-01-02/slide_06.jpg"
+      ],
+      "caption": "Im Amazonas wurde etwa alle zwei Tage eine neue Art entdeckt. 🌿\n\n381 neue Arten allein in den Jahren 2014 und 2015. Das zählt ein Bericht von WWF und dem brasilianischen Mamirauá-Institut. 216 davon sind Pflanzen. Dazu kommen ein Flussdelfin und ein Affe mit leuchtend orangem Schwanz. Wisch durch.\n\nAls Biologe lässt mich eine Frage nicht los: Was wächst dort noch, das keiner kennt? Genau daraus ist mein Thriller Stille Quelle entstanden. Ein Virus aus dem Amazonas, eine Botanikerin und eine Pflanze, an der jeder vorbeiläuft.\n\nWelche Art überrascht dich am meisten? Schreib's in die Kommentare und speicher dir den Post.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#amazonas #artenvielfalt #regenwald #stillequelle #biologie",
+      "fb_image": "sq/posts/2027-01-02/fb.jpg",
+      "fb_video": "sq/posts/2027-01-02/fb_video.mp4",
+      "fb_caption": "Im Amazonas wurde etwa alle zwei Tage eine neue Art entdeckt. 🌿\n\n381 neue Arten allein in den Jahren 2014 und 2015. Das zählt ein Bericht von WWF und dem brasilianischen Mamirauá-Institut. 216 davon sind Pflanzen. Dazu kommen ein Flussdelfin und ein Affe mit leuchtend orangem Schwanz.\n\nAls Biologe lässt mich eine Frage nicht los: Was wächst dort noch, das keiner kennt? Genau daraus ist mein Thriller Stille Quelle entstanden. Ein Virus aus dem Amazonas, eine Botanikerin und eine Pflanze, an der jeder vorbeiläuft.\n\nWelche Art überrascht dich am meisten? Schreib's in die Kommentare und speicher dir den Post.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#amazonas #artenvielfalt #regenwald #stillequelle #biologie",
+      "manychat": false,
+      "voiceover": false,
+      "voice_script": "",
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2027-01-02-story",
+      "date": "2027-01-02",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2027-01-02/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
+    },
+    {
+      "id": "2027-01-03-feed",
+      "date": "2027-01-03",
+      "kind": "feed",
+      "type": "reel",
+      "files": [
+        "sq/posts/2027-01-03/reel.mp4"
+      ],
+      "caption": "Ein Fluss, der Tiere kocht. Mitten im Regenwald. 🌫️\n\nWahr oder erfunden? Wahr. Der Shanay-Timpishka in Peru wird an seiner heißesten Stelle über 90 Grad heiß. Kleine Tiere, die hineinfallen, überleben das nicht. Einen Vulkan gibt es dort nicht. Nach heutigem Stand sickert Wasser tief in die Erde, heizt sich auf und steigt durch Risse im Gestein wieder nach oben.\n\nDer Amazonas steckt voller Dinge, die man kaum glauben mag. Dort beginnt auch mein Thriller Stille Quelle: mit einem unbekannten Virus und einer Pflanze, die niemand beachtet.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nLink in der Bio.\n\n#wahroderfalsch #amazonas #peru #stillequelle #natur",
+      "fb_caption": "Ein Fluss, der Tiere kocht. Mitten im Regenwald. 🌫️\n\nWahr oder erfunden? Wahr. Der Shanay-Timpishka in Peru wird an seiner heißesten Stelle über 90 Grad heiß. Kleine Tiere, die hineinfallen, überleben das nicht. Einen Vulkan gibt es dort nicht. Nach heutigem Stand sickert Wasser tief in die Erde, heizt sich auf und steigt durch Risse im Gestein wieder nach oben.\n\nDer Amazonas steckt voller Dinge, die man kaum glauben mag. Dort beginnt auch mein Thriller Stille Quelle: mit einem unbekannten Virus und einer Pflanze, die niemand beachtet.\n\nHättest du richtig getippt? Schreib wahr oder erfunden in die Kommentare.\nHol dir Stille Quelle als E-Book, Taschenbuch oder Hardcover.\nHier geht's zum Buch: https://www.amazon.de/stores/Tim-Walden/author/B0HNHYXVNB\n\n#wahroderfalsch #amazonas #peru #stillequelle #natur",
+      "manychat": false,
+      "voiceover": true,
+      "voice_script": "Im Regenwald von Peru fließt ein Fluss, der Tiere kocht. Wahr oder erfunden? Was meinst du? Wahr. An der heißesten Stelle hat er über neunzig Grad. Fällt ein Frosch hinein, hat er keine Chance. Die Hitze kommt tief aus der Erde. Ganz ohne Vulkan. Was verbirgt der Regenwald noch? Stille Quelle. Jetzt auf Amazon.",
+      "sfx": [
+        "herzschlag.mp3"
+      ],
+      "wahr_oder_erfunden": "wahr",
+      "status": "entwurf"
+    },
+    {
+      "id": "2027-01-03-story",
+      "date": "2027-01-03",
+      "kind": "story",
+      "type": "story",
+      "files": [
+        "sq/posts/2027-01-03/story.jpg"
+      ],
+      "caption": "",
+      "manychat": false,
+      "voiceover": false,
+      "sfx": [],
+      "wahr_oder_erfunden": null,
+      "status": "entwurf"
     }
   ]
 }
