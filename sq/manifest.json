@@ -1882,7 +1882,9 @@
       ],
       "wahr_oder_erfunden": null,
       "status": "freigegeben",
-      "fb_manual": true
+      "fb_manual": true,
+      "ig_post_id": "17971536599981774",
+      "ig_posted_at": "2026-12-29T19:28:02+01:00"
     },
     {
       "id": "2026-12-29-story",
@@ -1897,7 +1899,9 @@
       "voiceover": false,
       "sfx": [],
       "wahr_oder_erfunden": null,
-      "status": "freigegeben"
+      "status": "gepostet",
+      "ig_post_id": "18229438234344357",
+      "ig_posted_at": "2026-12-29T19:28:02+01:00"
     },
     {
       "id": "2026-12-30-feed",
