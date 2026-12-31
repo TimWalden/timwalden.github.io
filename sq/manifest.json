@@ -1960,7 +1960,8 @@
         "herzschlag.mp3"
       ],
       "wahr_oder_erfunden": "erfunden",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "fb_manual": true
     },
     {
       "id": "2026-12-31-story",
